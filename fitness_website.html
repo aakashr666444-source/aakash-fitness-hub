@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aakash Fitness Hub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body{
+            margin:0;
+            font-family:'Poppins', sans-serif;
+            background:#0d0d0d;
+            color:white;
+        }
+        header{
+            padding:20px;
+            text-align:center;
+            background:#111;
+            border-bottom:1px solid #333;
+        }
+        header h1{
+            font-size:2.2rem;
+            font-weight:700;
+            color:#ff3131;
+        }
+        .hero{
+            text-align:center;
+            padding:60px 20px;
+            background:url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438') center/cover no-repeat;
+            background-blend-mode:overlay;
+            background-color:rgba(0,0,0,0.5);
+        }
+        .hero h2{
+            font-size:2.5rem;
+            font-weight:700;
+        }
+        .hero p{
+            font-size:1.1rem;
+            margin-top:10px;
+        }
+        .section{
+            padding:50px 20px;
+            max-width:1100px;
+            margin:auto;
+        }
+        .section h2{
+            font-size:2rem;
+            color:#ff3131;
+            margin-bottom:20px;
+            text-align:center;
+        }
+        .services{
+            display:grid;
+            grid-template-columns:repeat(auto-fit, minmax(260px,1fr));
+            gap:20px;
+        }
+        .card{
+            background:#111;
+            padding:25px;
+            border-radius:14px;
+            border:1px solid #333;
+            text-align:center;
+        }
+        .card h3{
+            color:#ff3131;
+            margin-bottom:10px;
+        }
+        .contact{
+            text-align:center;
+            background:#111;
+            padding:40px 20px;
+            border-top:1px solid #333;
+        }
+        .contact a{
+            display:block;
+            margin:10px;
+            font-size:1.2rem;
+            color:#ff3131;
+            text-decoration:none;
+            font-weight:600;
+        }
+        footer{
+            text-align:center;
+            padding:15px;
+            background:#0d0d0d;
+            color:#777;
+            font-size:0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aH" alt="Aakash Photo" style="width:180px;border-radius:12px;margin-bottom:10px;" />
+        <h1>Aakash Fitness Hub</h1>
+        <p>Your Fitness – Your Transformation</p>
+    </header>
+
+    <section class="hero" style="background: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)), url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aH') center/cover no-repeat; padding:80px 20px; text-align:center;">
+        <h2 style="font-size:2.5rem; font-weight:700;">Fat Loss • Weight Gain • Powerlifting • Personal Training</h2>
+        <p style="font-size:1.2rem; margin-top:10px;">जिसे भी ट्रांसफॉर्मेशन चाहिए – सीधे वेबसाइट खोले और मुझसे कॉन्टैक्ट करे</p>
+    </section>
+
+    <section id="about" class="section">
+        <h2>About Me</h2>
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:30px; justify-content:center;">
+            <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aH" style="width:260px; border-radius:14px; border:1px solid #333;" />
+            <p style="max-width:600px; font-size:1.1rem; line-height:1.7;">
+                मेरा नाम <strong>Aakash</strong> है और मैं एक प्रोफेशनल फिटनेस कोच हूं। मैंने कई लोगों को फैट लॉस, वेट गेन, मसल बिल्डिंग और पावरलिफ्टिंग की तैयारी में शानदार रिज़ल्ट दिलाए हैं।<br><br>
+                मैं डाइट, वर्कआउट और लाइफस्टाइल — तीनों को मिलाकर पर्सनलाइज्ड कोचिंग देता हूं ताकि आपका ट्रांसफॉर्मेशन आसान और तेज़ हो सके।<br><br>
+                अगर आप अपनी फिटनेस जर्नी शुरू करना चाहते हैं — मैं आपकी हर स्टेप पर मदद करूँगा।
+            </p>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Our Services</h2>
+        <div class="services">
+            <div class="card">
+                <h3>Fat Loss Coaching</h3>
+                <p>तेज़ और क्लीन फैट लोज प्रोग्राम। डाइट + वर्कआउट प्लान।</p>
+            </div>
+            <div class="card">
+                <h3>Weight Gain & Muscle Gain</h3>
+                <p>स्ट्रक्चर्ड मास गेन प्लान, वेज और नॉन-वेज दोनों ऑप्शन।</p>
+            </div>
+            <div class="card">
+                <h3>Powerlifting Preparation</h3>
+                <p>स्क्वॉट, बेंच, डेडलिफ्ट – कम्पटीशन लेवल ट्रेनिंग।</p>
+            </div>
+            <div class="card">
+                <h3>Personal Training</h3>
+                <p>वन-ऑन-वन ट्रेनिंग, डेली गाइडेंस और प्रोग्रेस ट्रैकिंग।</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="contact-form">
+        <h2>Contact Form</h2>
+        <form style="max-width:600px; margin:auto; display:flex; flex-direction:column; gap:15px;">
+            <input type="text" placeholder="Your Name" style="padding:12px; border-radius:8px; border:1px solid #333; background:#0d0d0d; color:white;" />
+            <input type="tel" placeholder="Phone Number" style="padding:12px; border-radius:8px; border:1px solid #333; background:#0d0d0d; color:white;" />
+            <textarea placeholder="Your Goal (Fat Loss, Weight Gain, Powerlifting...)" rows="4" style="padding:12px; border-radius:8px; border:1px solid #333; background:#0d0d0d; color:white;"></textarea>
+            <button style="padding:14px; border:none; border-radius:8px; background:#ff3131; color:white; font-size:1.1rem; font-weight:600; cursor:pointer;">Submit</button>
+        </form>
+    </section>
+
+    <section class="contact"">
+        <h2>Contact Me</h2>
+        <a href="tel:+910000000000">📞 Call: +91 8882567543</a>
+        <a href="https://instagram.com/Aakash033official">📸 Instagram: @Aakash033official</a>
+        <a href="https://yourwebsite.com">🌐 Visit Website</a>
+    </section>
+
+    <footer>
+        © 2025 Aakash Fitness Hub. All Rights Reserved.
+    </footer>
+</body>
+</html>
